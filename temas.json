@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-10-29",
+ "atualizado": "2026-12-12",
  "temas": [
   {
    "categoria": "Reforma Tributária",
@@ -102,52 +102,48 @@
    ]
   },
   {
-   "categoria": "Notas Fiscais",
-   "titulo": "NFS-e Padrão Nacional: o que você precisa saber",
-   "resumo": "A nota de serviço está caminhando para um padrão único em todo o país.",
+   "categoria": "Retenções",
+   "titulo": "Retenção na fonte de PIS, Cofins e CSLL: 4,65%",
+   "resumo": "Prestou serviço para outra empresa? Pode haver retenção federal na sua nota.",
    "slides": [
     {
-     "t": "O que é",
-     "x": "Um sistema nacional para emissão de NFS-e, com regras e leiaute únicos para os municípios que aderirem."
+     "t": "De onde vem o 4,65%",
+     "x": "PIS 0,65% + Cofins 3,00% + CSLL 1,00% sobre pagamentos por serviços prestados entre empresas."
     },
     {
-     "t": "Vantagens",
-     "x": "Menos portais diferentes, menos retrabalho e mais padronização para quem atende vários municípios."
+     "t": "Quem retém",
+     "x": "A empresa que paga o serviço, nas hipóteses previstas na lei. Ela recolhe e informa."
     },
     {
-     "t": "Para o MEI e o Simples",
-     "x": "A emissão pelo Portal Nacional se tornou rotina para muitos. Verifique a regra do seu município."
+     "t": "E o Simples Nacional?",
+     "x": "Optantes pelo Simples, em regra, têm tratamento específico e devem seguir as exigências para evitar a retenção. Confira a regra."
     },
     {
-     "t": "Reforma Tributária",
-     "x": "O padrão nacional é a base para as informações de CBS e IBS nas notas de serviço."
+     "t": "Onde dá erro",
+     "x": "Calcular sobre a base errada, esquecer de informar na nota ou não controlar o valor retido para abater depois."
     },
     {
-     "t": "Cuidado",
-     "x": "Cadastros, códigos de serviço e retenções precisam estar corretos antes de emitir."
+     "t": "Fique atento",
+     "x": "Cada tipo de serviço tem regras próprias. Revise seus contratos e suas notas."
     }
    ]
   },
   {
-   "categoria": "ICMS",
-   "titulo": "DIFAL: a diferença que pega muita empresa",
-   "resumo": "Comprou de outro estado para uso ou ativo? Pode ter diferencial de alíquota a recolher.",
+   "categoria": "Reforma Tributária",
+   "titulo": "Cashback e Imposto Seletivo em 2 minutos",
+   "resumo": "Dois pontos da Reforma que geram dúvidas: devolução de imposto para famílias e o imposto sobre produtos nocivos.",
    "slides": [
     {
-     "t": "O que é",
-     "x": "Diferença entre a alíquota interna do seu estado e a alíquota interestadual da operação."
+     "t": "Cashback",
+     "x": "Devolução de parte da CBS e do IBS para famílias de baixa renda em determinados consumos, como energia, gás e água."
     },
     {
-     "t": "Quando ocorre",
-     "x": "Em compras interestaduais para uso e consumo ou ativo imobilizado, e em vendas ao consumidor final não contribuinte."
+     "t": "Imposto Seletivo",
+     "x": "Tributo extra sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas."
     },
     {
-     "t": "Antecipação",
-     "x": "Alguns estados exigem recolhimento na entrada da mercadoria, antes da venda."
-    },
-    {
-     "t": "Como evitar",
-     "x": "Conferir CFOP, destino e o tipo de operação. Planeje antes de fechar a compra."
+     "t": "E a minha empresa?",
+     "x": "Se atua nesses setores, o impacto na precificação pode ser relevante. Os demais setores sentem pelos fornecedores."
     }
    ]
   }
