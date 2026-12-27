@@ -180,7 +180,7 @@ footer h2{font-size:clamp(28px,4.5vw,44px);max-width:720px;margin:0 auto 26px}
 
 <section class="sobre" id="em-alta" hidden>
 <div class="wrap" style="max-width:1080px;text-align:left">
-  <div class="head"><div class="eyebrow">Em alta</div><h2>Em alta na Reforma Tributária</h2><p>Os temas que mais geram dúvidas nas empresas agora.</p></div>
+  <div class="head"><div class="eyebrow">Em alta</div><h2>O que mudou nos impostos</h2><p>Reforma Tributária, Simples, MEI e notas fiscais: o que a sua empresa precisa saber agora.</p></div>
   <div class="grid" id="altaGrid"></div>
   <div class="cta-mid"><a class="btn btn-gold" href="https://wa.me/5531996665551?text=Ol%C3%A1%2C%20Hebert!%20Vim%20pelo%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Tirar minhas dúvidas no WhatsApp</a></div>
 </div>
@@ -226,7 +226,7 @@ footer h2{font-size:clamp(28px,4.5vw,44px);max-width:720px;margin:0 auto 26px}
 fetch('temas.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){
   if(!d||!d.temas||!d.temas.length)return;
   var g=document.getElementById('altaGrid');
-  d.temas.slice(0,6).forEach(function(t){
+  d.temas.slice(0,12).forEach(function(t){
     var c=document.createElement('button');c.type='button';c.className='card tcard';
     var k=document.createElement('div');k.className='eyebrow';k.style.fontSize='11px';k.textContent=t.categoria||'';
     var h=document.createElement('h3');h.textContent=t.titulo||'';

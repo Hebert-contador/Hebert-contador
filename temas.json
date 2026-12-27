@@ -1,149 +1,323 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-26",
  "temas": [
   {
    "categoria": "Reforma Tributária",
-   "titulo": "Reforma Tributária: o que muda na sua empresa",
-   "resumo": "Cinco tributos viram três. Entenda o novo desenho dos impostos sobre o consumo.",
+   "titulo": "CBS e IBS: cobrança começa em 1º de março de 2027",
+   "resumo": "Não é mais em janeiro. Veja o que muda e o que continua igual até lá.",
    "slides": [
     {
-     "t": "Cinco viram três",
-     "x": "PIS, Cofins e IPI dão lugar à CBS (federal). ICMS e ISS dão lugar ao IBS (estados e municípios). Entra também o Imposto Seletivo."
+     "t": "O que aconteceu",
+     "x": "Um acordo homologado no STF adiou o início da cobrança da CBS, do IBS e do Imposto Seletivo para 01/03/2027."
     },
     {
-     "t": "2026: ano de teste",
-     "x": "Alíquotas de teste de 0,9% de CBS e 0,1% de IBS, compensáveis. É o momento de testar o sistema e ajustar as notas."
+     "t": "Janeiro e fevereiro",
+     "x": "PIS, Cofins e IPI continuam sendo apurados e pagos como hoje, com as mesmas declarações. ICMS e ISS também seguem normais."
     },
     {
-     "t": "2027 a 2032: transição",
-     "x": "A CBS assume o lugar de PIS e Cofins. O IBS entra aos poucos enquanto ICMS e ISS vão sendo reduzidos."
+     "t": "A nota fiscal não parou",
+     "x": "O destaque de CBS e IBS na nota continua, ainda como teste e sem recolhimento até 28/02/2027."
+    },
+    {
+     "t": "Fique atento",
+     "x": "A decisão já vale, mas ainda passa pelo Plenário do STF. Acompanhe antes de mudar seus sistemas."
+    },
+    {
+     "t": "Use os dois meses",
+     "x": "Aproveite o prazo para revisar cadastros, preços, contratos e o emissor de notas."
+    }
+   ]
+  },
+  {
+   "categoria": "Reforma Tributária",
+   "titulo": "Reforma Tributária: o que muda na sua empresa",
+   "resumo": "Um novo desenho para os impostos sobre o consumo. Veja o calendário atualizado.",
+   "slides": [
+    {
+     "t": "O que substitui o quê",
+     "x": "PIS e Cofins dão lugar à CBS (federal). ICMS e ISS dão lugar ao IBS (estados e municípios). O IPI vai a zero na maioria dos produtos e entra o Imposto Seletivo."
+    },
+    {
+     "t": "Até 28/02/2027: teste",
+     "x": "PIS e Cofins continuam. CBS e IBS aparecem na nota, mas sem recolhimento."
+    },
+    {
+     "t": "01/03/2027: começa a CBS",
+     "x": "A CBS passa a ser cobrada no lugar de PIS e Cofins. O IBS entra com 0,1%."
+    },
+    {
+     "t": "2029 a 2032: transição",
+     "x": "ICMS e ISS diminuem um pouco a cada ano, enquanto o IBS aumenta."
     },
     {
      "t": "2033: sistema novo",
-     "x": "ICMS e ISS deixam de existir. Vale o novo modelo, com crédito amplo e cobrança no destino."
+     "x": "ICMS e ISS deixam de existir."
     },
     {
      "t": "O que fazer agora",
-     "x": "Revise cadastros, NCM, notas fiscais e contratos. Quem se prepara antes sofre menos na virada."
+     "x": "Revise cadastros, NCM, notas fiscais, preços e contratos."
+    }
+   ]
+  },
+  {
+   "categoria": "Notas Fiscais",
+   "titulo": "Nota fiscal em janeiro de 2027: o que destacar",
+   "resumo": "A partir de 01/01/2027 mudam as alíquotas que aparecem na nota.",
+   "slides": [
+    {
+     "t": "As novas alíquotas",
+     "x": "CBS de 10,4% e IBS de 0,1%, com os redutores de cada produto ou serviço."
+    },
+    {
+     "t": "Precisa pagar?",
+     "x": "Não. Até 28/02/2027 o destaque é teste, sem recolhimento de CBS e IBS."
+    },
+    {
+     "t": "E o Simples Nacional?",
+     "x": "Quem está no Simples e não optou pelo regime regular não precisa destacar CBS e IBS até 28/02/2027."
+    },
+    {
+     "t": "E se eu errar?",
+     "x": "Não haverá punição por erro até 28/02/2027 para quem cumprir os requisitos do Programa de Conformidade."
+    },
+    {
+     "t": "Antes de emitir",
+     "x": "Confirme com o fornecedor do seu sistema se ele já está com as alíquotas de 2027."
     }
    ]
   },
   {
    "categoria": "Reforma Tributária",
-   "titulo": "Simples Nacional e a Reforma: continua existindo?",
-   "resumo": "O Simples continua, mas a Reforma muda a forma de competir com quem está no regime regular.",
+   "titulo": "Simples Nacional e a Reforma: o que muda",
+   "resumo": "O Simples continua, mas agora existe uma escolha a fazer sobre CBS e IBS.",
    "slides": [
     {
      "t": "O Simples continua",
-     "x": "As empresas do Simples seguem com o DAS unificado e as regras do regime."
+     "x": "A empresa segue pagando em um único DAS e mantém as regras do regime."
     },
     {
      "t": "Crédito para o cliente",
-     "x": "Quem compra de empresa do Simples pode aproveitar menos crédito do que compraria de empresa fora do Simples."
+     "x": "Quem compra de empresa do Simples só aproveita como crédito o valor de CBS e IBS pago dentro do DAS."
     },
     {
-     "t": "A opção pelo regime regular",
-     "x": "A empresa pode avaliar apurar CBS e IBS fora do DAS para repassar crédito cheio ao cliente."
+     "t": "A opção por fora",
+     "x": "A empresa pode apurar CBS e IBS fora do DAS e repassar crédito cheio. Os demais tributos ficam no Simples."
+    },
+    {
+     "t": "Quando escolher",
+     "x": "A opção é por semestre. A próxima janela é em março de 2027, para valer no segundo semestre."
     },
     {
      "t": "Qual é melhor?",
-     "x": "Depende do perfil dos clientes: se vendem para empresas, o crédito pesa. Se vendem para consumidor final, o Simples tende a continuar vantajoso."
-    },
-    {
-     "t": "Faça a simulação",
-     "x": "Compare os dois cenários com números reais antes de decidir."
+     "x": "Se vende para empresas, o crédito pesa. Se vende para consumidor final, o DAS único tende a compensar. Simule antes."
     }
    ]
   },
   {
-   "categoria": "Reforma Tributária",
-   "titulo": "Split payment: o imposto sai antes de o dinheiro chegar",
-   "resumo": "Com o split payment, parte do valor da venda vai direto para o Fisco no pagamento.",
+   "categoria": "Regimes",
+   "titulo": "Simples Nacional: fim do regime de caixa",
+   "resumo": "Em 2027 o imposto passa a ser sobre o que você faturou, e não sobre o que recebeu.",
    "slides": [
     {
-     "t": "Como funciona",
-     "x": "No momento do pagamento, o sistema separa a parte do imposto e envia direto ao governo. O vendedor recebe o restante."
+     "t": "O que mudou",
+     "x": "A opção de pagar o DAS só quando o cliente paga acaba. Vale a data do faturamento."
     },
     {
-     "t": "Por que existe",
-     "x": "Reduz sonegação e fraude, porque o imposto é recolhido no próprio pagamento."
+     "t": "Atenção a dezembro",
+     "x": "Quem usava o caixa em 2026 deve incluir na apuração de dezembro tudo o que ainda não recebeu, até as parcelas a vencer."
     },
     {
-     "t": "Impacto no caixa",
-     "x": "O dinheiro que chega é menor que o valor da nota. Quem não planejar pode sentir no capital de giro."
+     "t": "Vai pagar duas vezes?",
+     "x": "Não. Quando o cliente pagar depois, esse valor não entra de novo na conta."
     },
     {
-     "t": "O que a empresa precisa",
-     "x": "Fluxo de caixa projetado já líquido de imposto e notas fiscais corretas — erro na nota afeta o recolhimento."
+     "t": "O impacto",
+     "x": "O DAS de dezembro pode vir maior. Ele vence em janeiro de 2027."
+    },
+    {
+     "t": "O que fazer",
+     "x": "Levante os valores a receber em 31/12/2026 e separe o dinheiro do imposto."
     }
    ]
   },
   {
-   "categoria": "Reforma Tributária",
-   "titulo": "Crédito amplo: quem compra gera crédito",
-   "resumo": "A não cumulatividade ampla muda o cálculo do imposto: o crédito passa a valer para quase tudo que é da atividade.",
+   "categoria": "Regimes",
+   "titulo": "MEI em 2027: limite sobe para R$ 110 mil",
+   "resumo": "O limite de faturamento do MEI vai aumentar. Veja os novos valores.",
    "slides": [
     {
-     "t": "Regra geral",
-     "x": "O imposto pago na compra vira crédito para abater o imposto da venda, desde que ligado à atividade da empresa."
+     "t": "Os novos limites",
+     "x": "R$ 110 mil em 2027 e R$ 140 mil a partir de 2028. Em 2026 ainda valem R$ 81 mil."
     },
     {
-     "t": "Por que é importante",
-     "x": "Quem comprava sem crédito pode passar a ter. Quem vende a clientes que usam crédito precisa se adaptar."
+     "t": "Abriu durante o ano?",
+     "x": "Em 2027 o limite é proporcional: R$ 9.166,67 por mês de atividade."
     },
     {
-     "t": "Nota fiscal vira ativo",
-     "x": "Nota emitida errada ou fornecedor irregular pode significar crédito perdido."
+     "t": "Até 2 empregados",
+     "x": "A partir de 2027 o MEI poderá ter dois empregados, cada um com um salário mínimo ou o piso da categoria."
     },
     {
-     "t": "Cuidado",
-     "x": "Existem exceções e regimes diferenciados. Cada atividade precisa de análise."
+     "t": "Passou do limite?",
+     "x": "Até 20% de excesso, a saída é no ano seguinte. Acima de 20%, a saída é retroativa e a conta pesa."
+    },
+    {
+     "t": "Saiu do MEI em 2026?",
+     "x": "Quem saiu por faturar até R$ 110 mil pode voltar em 2027. Em alguns casos é preciso pedir até 29/01/2027."
     }
    ]
   },
   {
    "categoria": "Retenções",
-   "titulo": "Retenção na fonte de PIS, Cofins e CSLL: 4,65%",
-   "resumo": "Prestou serviço para outra empresa? Pode haver retenção federal na sua nota.",
+   "titulo": "Retenção de 4,65% na nota: vai cair para 1%",
+   "resumo": "Com o fim de PIS e Cofins, a retenção na nota de serviço também muda.",
    "slides": [
     {
-     "t": "De onde vem o 4,65%",
-     "x": "PIS 0,65% + Cofins 3,00% + CSLL 1,00% sobre pagamentos por serviços prestados entre empresas."
+     "t": "Como é hoje",
+     "x": "PIS 0,65%, Cofins 3% e CSLL 1%: total de 4,65% retido em serviços entre empresas previstos em lei."
     },
     {
-     "t": "Quem retém",
-     "x": "A empresa que paga o serviço, nas hipóteses previstas na lei. Ela recolhe e informa."
+     "t": "Como vai ficar",
+     "x": "Sai a parte de PIS e Cofins. Fica só a CSLL, de 1%."
     },
     {
-     "t": "E o Simples Nacional?",
-     "x": "Optantes pelo Simples, em regra, têm tratamento específico e devem seguir as exigências para evitar a retenção. Confira a regra."
+     "t": "A partir de quando?",
+     "x": "A lei prevê 01/01/2027. Mas PIS e Cofins foram mantidos até 28/02/2027, e a Receita ainda vai ajustar as normas."
     },
     {
-     "t": "Onde dá erro",
-     "x": "Calcular sobre a base errada, esquecer de informar na nota ou não controlar o valor retido para abater depois."
+     "t": "O que não muda",
+     "x": "Imposto de Renda na fonte, INSS de 11% e ISS retido seguem com regras próprias. O Simples segue dispensado desta retenção."
     },
     {
-     "t": "Fique atento",
-     "x": "Cada tipo de serviço tem regras próprias. Revise seus contratos e suas notas."
+     "t": "O que fazer",
+     "x": "Confirme a regra antes de pagar ou emitir notas em janeiro e fevereiro."
     }
    ]
   },
   {
    "categoria": "Reforma Tributária",
-   "titulo": "Cashback e Imposto Seletivo em 2 minutos",
-   "resumo": "Dois pontos da Reforma que geram dúvidas: devolução de imposto para famílias e o imposto sobre produtos nocivos.",
+   "titulo": "CBS de 10,4%: quem paga menos?",
+   "resumo": "A alíquota de 2027 foi definida, mas nem todo mundo paga cheio.",
    "slides": [
     {
-     "t": "Cashback",
-     "x": "Devolução de parte da CBS e do IBS para famílias de baixa renda em determinados consumos, como energia, gás e água."
+     "t": "De onde vem o número",
+     "x": "O Senado fixou a referência em 10,5%. Em 2027 e 2028 há redução de 0,1 ponto, por causa do IBS de 0,1%."
     },
     {
-     "t": "Imposto Seletivo",
-     "x": "Tributo extra sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas."
+     "t": "Alíquota zero",
+     "x": "Produtos da Cesta Básica Nacional."
     },
     {
-     "t": "E a minha empresa?",
-     "x": "Se atua nesses setores, o impacto na precificação pode ser relevante. Os demais setores sentem pelos fornecedores."
+     "t": "Redução de 60%",
+     "x": "Educação, saúde, medicamentos e alimentos, entre outros, conforme as listas da lei."
+    },
+    {
+     "t": "Redução de 30%",
+     "x": "Profissões regulamentadas, como contadores, advogados, engenheiros e arquitetos, se cumprirem os requisitos."
+    },
+    {
+     "t": "O que decide",
+     "x": "A classificação correta do produto ou serviço. Código errado significa imposto errado."
+    }
+   ]
+  },
+  {
+   "categoria": "Reforma Tributária",
+   "titulo": "Split payment: o imposto vai sair na hora do pagamento",
+   "resumo": "Ainda não é obrigatório, mas vai mexer com o caixa da empresa.",
+   "slides": [
+    {
+     "t": "O que será",
+     "x": "No pagamento, o sistema vai separar CBS e IBS e enviar direto ao governo. O vendedor recebe o restante."
+    },
+    {
+     "t": "Já está valendo?",
+     "x": "Não. A plataforma está em testes e não há data de obrigatoriedade publicada."
+    },
+    {
+     "t": "Impacto no caixa",
+     "x": "O dinheiro que entra será menor que o valor da nota. Isso pesa no capital de giro."
+    },
+    {
+     "t": "Como se preparar",
+     "x": "Projete o caixa já sem o imposto e capriche na nota: erro no documento afeta o recolhimento."
+    }
+   ]
+  },
+  {
+   "categoria": "Notas Fiscais",
+   "titulo": "NFS-e Nacional: já é obrigatória no Simples",
+   "resumo": "A nota de serviço agora segue um padrão único no país.",
+   "slides": [
+    {
+     "t": "O que é",
+     "x": "Um modelo nacional de nota de serviço. Os municípios são obrigados a adotar o padrão desde 2026."
+    },
+    {
+     "t": "Simples Nacional",
+     "x": "Desde 01/11/2026, prestadores do Simples devem emitir pelo Emissor Nacional."
+    },
+    {
+     "t": "Reforma na nota",
+     "x": "É nela que vão os dados de CBS e IBS dos serviços."
+    },
+    {
+     "t": "Aluguel e condomínio",
+     "x": "A obrigação de emitir nas locações e nos condomínios alcançados pela regra ficou para 01/03/2027."
+    },
+    {
+     "t": "Antes de emitir",
+     "x": "Confira código do serviço, NBS, município e retenções."
+    }
+   ]
+  },
+  {
+   "categoria": "Regimes",
+   "titulo": "Lucro Presumido em 2027: imposto maior acima de R$ 5 milhões",
+   "resumo": "O aumento que era de 10% passou para 20%. Refaça a conta antes de escolher o regime.",
+   "slides": [
+    {
+     "t": "Como funciona",
+     "x": "O imposto é calculado sobre um percentual presumido do faturamento, e não sobre o lucro de verdade."
+    },
+    {
+     "t": "O que mudou",
+     "x": "Sobre a parte da receita que passar de R$ 5 milhões no ano, o percentual de presunção sobe 20%."
+    },
+    {
+     "t": "Na prática",
+     "x": "Uma presunção de 32% vira 38,4%, e uma de 8% vira 9,6%, só na parte que exceder."
+    },
+    {
+     "t": "Quando começa",
+     "x": "IRPJ em 01/01/2027 e CSLL em 01/03/2027. Até lá vale o acréscimo de 10%."
+    },
+    {
+     "t": "O que comparar",
+     "x": "Simule Simples, Presumido e Real com 12 meses de números, incluindo folha e CBS."
+    }
+   ]
+  },
+  {
+   "categoria": "Imposto de Renda",
+   "titulo": "LCI e LCA: fim da isenção em 2027",
+   "resumo": "Investimentos que eram isentos passam a ter 5% de imposto.",
+   "slides": [
+    {
+     "t": "O que muda",
+     "x": "A partir de 01/01/2027, os rendimentos da pessoa física passam a ter 5% de Imposto de Renda na fonte."
+    },
+    {
+     "t": "Quais títulos",
+     "x": "LCI, LCA, LIG, CRI e CRA."
+    },
+    {
+     "t": "E os antigos?",
+     "x": "Títulos emitidos e integralizados até 31/12/2026 continuam com a regra anterior, mesmo se vendidos depois."
+    },
+    {
+     "t": "Fique atento",
+     "x": "O imposto é sobre o rendimento, e não sobre o valor aplicado. Guarde os informes do banco."
     }
    ]
   }
