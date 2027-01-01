@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2027-01-01",
  "temas": [
   {
    "categoria": "Reforma Tributária",
@@ -88,24 +88,24 @@
   },
   {
    "categoria": "Reforma Tributária",
-   "titulo": "Simples Nacional e a Reforma: o que muda",
-   "resumo": "O Simples continua, mas agora existe uma escolha a fazer sobre CBS e IBS.",
+   "titulo": "Simples Nacional e a Reforma: as mudanças ficaram para março",
+   "resumo": "Janeiro e fevereiro de 2027 seguem as regras de 2026. O resto começa em março.",
    "slides": [
     {
-     "t": "O Simples continua",
-     "x": "A empresa segue pagando em um único DAS e mantém as regras do regime."
+     "t": "Janeiro e fevereiro",
+     "x": "O DAS é calculado com as tabelas usadas em 2026."
     },
     {
-     "t": "Crédito para o cliente",
-     "x": "Quem compra de empresa do Simples só aproveita como crédito o valor de CBS e IBS pago dentro do DAS."
+     "t": "O que não foi adiado",
+     "x": "O fim do regime de caixa e o sublimite de R$ 3,6 milhões para ICMS e ISS."
     },
     {
-     "t": "A opção por fora",
-     "x": "A empresa pode apurar CBS e IBS fora do DAS e repassar crédito cheio. Os demais tributos ficam no Simples."
+     "t": "A partir de março",
+     "x": "Entram IBS e CBS, novas tabelas e nova forma de contar o faturamento."
     },
     {
-     "t": "Quando escolher",
-     "x": "A opção é por semestre. A próxima janela é em março de 2027, para valer no segundo semestre."
+     "t": "Optou por fora do DAS?",
+     "x": "A escolha continua válida, sem nova opção, mas os efeitos começam em 01/03/2027."
     },
     {
      "t": "Qual é melhor?",
@@ -120,23 +120,23 @@
    "slides": [
     {
      "t": "O que mudou",
-     "x": "A opção de pagar o DAS só quando o cliente paga acaba. Vale a data do faturamento."
+     "x": "A opção de pagar o DAS só quando o cliente paga acabou. Vale a data do faturamento."
     },
     {
-     "t": "Atenção a dezembro",
-     "x": "Quem usava o caixa em 2026 deve incluir na apuração de dezembro tudo o que ainda não recebeu, até as parcelas a vencer."
+     "t": "Não foi adiado",
+     "x": "Os outros ajustes do Simples ficaram para março, mas o fim do caixa vale desde 01/01/2027."
+    },
+    {
+     "t": "O que ficou a receber",
+     "x": "Os valores ainda não recebidos precisam entrar na apuração. Há orientações oficiais diferentes sobre o mês: confirme antes de pagar o DAS."
     },
     {
      "t": "Vai pagar duas vezes?",
      "x": "Não. Quando o cliente pagar depois, esse valor não entra de novo na conta."
     },
     {
-     "t": "O impacto",
-     "x": "O DAS de dezembro pode vir maior. Ele vence em janeiro de 2027."
-    },
-    {
      "t": "O que fazer",
-     "x": "Levante os valores a receber em 31/12/2026 e separe o dinheiro do imposto."
+     "x": "Levante os valores a receber em 31/12/2026, fale com o seu contador e separe o dinheiro do imposto."
     }
    ]
   },
@@ -223,24 +223,28 @@
   },
   {
    "categoria": "Reforma Tributária",
-   "titulo": "Split payment: o imposto vai sair na hora do pagamento",
-   "resumo": "Ainda não é obrigatório, mas vai mexer com o caixa da empresa.",
+   "titulo": "Split payment: começa devagar e, no início, é opcional",
+   "resumo": "O imposto separado na hora do pagamento chega aos poucos a partir de 2027.",
    "slides": [
     {
-     "t": "O que será",
-     "x": "No pagamento, o sistema vai separar CBS e IBS e enviar direto ao governo. O vendedor recebe o restante."
+     "t": "O que é",
+     "x": "No pagamento, o sistema separa CBS e IBS e envia direto ao governo. O vendedor recebe o restante."
     },
     {
-     "t": "Já está valendo?",
-     "x": "Não. A plataforma está em testes e não há data de obrigatoriedade publicada."
+     "t": "Quando",
+     "x": "Implantação gradual a partir de 2027, com conclusão prevista para 2028."
     },
     {
-     "t": "Impacto no caixa",
-     "x": "O dinheiro que entra será menor que o valor da nota. Isso pesa no capital de giro."
+     "t": "Para quem",
+     "x": "Na primeira etapa é opcional e só entre empresas. Não atinge a venda para consumidor final."
+    },
+    {
+     "t": "Bancos",
+     "x": "A expectativa é que as principais instituições ofereçam a função no segundo semestre de 2027."
     },
     {
      "t": "Como se preparar",
-     "x": "Projete o caixa já sem o imposto e capriche na nota: erro no documento afeta o recolhimento."
+     "x": "Projete o caixa já sem o imposto e capriche na nota fiscal."
     }
    ]
   },
